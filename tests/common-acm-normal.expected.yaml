@@ -1059,8 +1059,6 @@ spec:
                         value: acm-edge
                       - name: global.experimentalCapabilities
                         value: 
-                      - name: clusterGroup.isHubCluster
-                        value: "false"
                   destination:
                     server: https://kubernetes.default.svc
                     namespace: mypattern-acm-edge
@@ -1157,8 +1155,6 @@ spec:
                         value: acm-provision-edge
                       - name: global.experimentalCapabilities
                         value: 
-                      - name: clusterGroup.isHubCluster
-                        value: "false"
                   destination:
                     server: https://kubernetes.default.svc
                     namespace: mypattern-acm-provision-edge
